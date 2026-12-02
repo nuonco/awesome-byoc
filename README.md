@@ -136,6 +136,10 @@
 | Full Self-Hosted           | Everything runs in your environment, supporting air-gapped deployments.           |
 
 
+## Deployment
+
+To run your own copy of the website, see [DEPLOYMENT.md](DEPLOYMENT.md).
+
 ## Contributing
 
 Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a tool.
