@@ -72,6 +72,7 @@
 - [Matillion](https://www.matillion.com) - Cloud ELT platform with customer-managed agents deployed in your own cloud VPC. ([Docs](https://docs.matillion.com/data-productivity-cloud/security/docs/deployment-options/))
 - [Nango](https://nango.dev) - Product integrations and API auth platform, run by Nango inside your own cloud account. ([Docs](https://nango.dev/docs/guides/platform/self-hosting/byoc), [Source Code](https://github.com/NangoHQ/nango))
 - [Snowflake Openflow](https://www.snowflake.com/en/blog/openflow-byoc-data-integration/) - BYOC data integration that moves data into Snowflake while keeping compute in your environment.
+- [Workato](https://www.workato.com/platform/deployment-options) - Enterprise iPaaS and automation platform with Private Workato running in your own AWS private cloud. ([Docs](https://docs.workato.com/))
 
 ### Storage
 
