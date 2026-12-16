@@ -82,7 +82,7 @@
 - [Northflank](https://northflank.com/) - Dev platform for running databases, agents, GPU workloads, and jobs. ([Docs](https://northflank.com/docs))
 - [Okteto](https://www.okteto.com/) - Remote Development Environments for Humans and Agents.
 - [Ona](https://ona.com) - Mission control for software projects and AI agents.
-- [Qovery](https://www.qovery.com/) - DevOps platform that deploys apps, databases, Helm charts and Terraform modules on Kubernetes in your own AWS, GCP, Azure or Scaleway account, or on a cluster you already run. ([Docs](https://www.qovery.com/docs/getting-started/introduction))
+- [Qovery](https://www.qovery.com/) - Agentic DevOps platform that deploys apps, databases, Helm charts and Terraform modules on Kubernetes in your own AWS, GCP, Azure or Scaleway account, or on a cluster you already run. ([Docs](https://www.qovery.com/docs/getting-started/introduction))
 - [Restate](https://www.restate.dev/) - Durable execution platform for workflows, AI agents, and microservice orchestration, deployed via Terraform into a dedicated VPC in your own cloud (AWS and GCP, Azure in preview). ([Docs](https://docs.restate.dev/byoc/overview))
 - [Vercel](https://vercel.com/changelog/bring-your-own-cloud-on-aws-is-now-generally-available) - Deploy enterprise apps and AI agents in your own cloud, with Vercel running the control plane. ([Docs](https://vercel.com/docs/networking/bring-your-own-cloud))
 
