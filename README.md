@@ -95,9 +95,9 @@
 ### AI App Builders
 
 - [Lovable](https://lovable.dev) - AI app builder with Deploy on AWS and Azure for running apps in your own cloud account. ([Docs](https://lovable.dev/blog/enterprise-features-october-roundup))
+- [Prod AI](https://prod.ai) - AI agent and internal app platform with a vendor-managed, single-tenant instance in your AWS account. ([Docs](https://docs.prod.ai/deployment/overview))
 - [Replit](https://replit.com) - AI coding platform with BYOC for running the Replit platform or published apps in your cloud. ([Docs](https://docs.replit.com/teams/bring-your-own-cloud))
 - [Retool](https://retool.com) - Low-code internal tool builder with vendor-managed deployment in your AWS VPC. ([Docs](https://docs.retool.com/self-hosted/retool-managed/concepts/architecture))
-- [Superblocks](https://www.superblocks.com) - Internal tools platform with vendor-managed data plane in your AWS. ([Docs](https://docs.superblocks.com/enterprise/cloud-prem/aws))
 
 ### Agent Infrastructure
 
