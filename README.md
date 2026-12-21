@@ -80,6 +80,7 @@
 
 ### Dev Platforms
 
+- [Encore](https://encore.dev/) - Declare infrastructure in code with the open-source Cloud SDK. Encore Platform deploys your app and provisions resources in your AWS account or Google Cloud project on a paid plan. ([Docs](https://encore.dev/docs/platform/deploy/own-cloud))
 - [Northflank](https://northflank.com/) - Dev platform for running databases, agents, GPU workloads, and jobs. ([Docs](https://northflank.com/docs))
 - [Okteto](https://www.okteto.com/) - Remote Development Environments for Humans and Agents.
 - [Ona](https://ona.com) - Mission control for software projects and AI agents.
