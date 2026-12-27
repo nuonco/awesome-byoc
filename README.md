@@ -80,6 +80,7 @@
 
 ### Dev Platforms
 
+- [Depot](https://depot.dev) - Container builds that run in your own AWS account, with build compute and cache data staying there while Depot manages the deployment. ([Docs](https://depot.dev/docs/managed/overview))
 - [Northflank](https://northflank.com/) - Dev platform for running databases, agents, GPU workloads, and jobs. ([Docs](https://northflank.com/docs))
 - [Okteto](https://www.okteto.com/) - Remote Development Environments for Humans and Agents.
 - [Ona](https://ona.com) - Mission control for software projects and AI agents.
